@@ -29,7 +29,7 @@ export default function Footer({ active, scrollTo }) {
         </div>
 
         <p className="footer-copy">
-          © 2026 <span>Hirufanullah</span>. Designed &amp; built with React.
+          © 2026 <span>Hirufanullah</span>.
         </p>
       </div>
     </footer>
