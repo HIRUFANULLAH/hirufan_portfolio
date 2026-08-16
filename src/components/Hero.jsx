@@ -40,7 +40,7 @@ export default function Hero({ scrollTo }) {
           <button className="btn btn-primary" onClick={() => scrollTo('Contact')}>
             Let’s Connect <FiArrowRight />
           </button>
-          <a className="btn btn-ghost" href={cvPath} download="Hirufanullah_CV.pdf">
+          <a className="btn btn-ghost" href={cvPath} download="My_CV.pdf">
             Download CV <FiDownload />
           </a>
         </div>
