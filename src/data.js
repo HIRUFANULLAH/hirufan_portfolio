@@ -203,4 +203,4 @@ export const contact = {
   },
 }
 
-export const cvPath = asset('/assets/pdf/Hirufanullah-CV.pdf')
+export const cvPath = asset('/assets/pdf/Hirufanullah-Resume.pdf')
