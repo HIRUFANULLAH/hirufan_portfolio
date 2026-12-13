@@ -1158,19 +1158,6 @@ a {
   color: var(--muted);
   margin-top: 6px;
 }
-.cert-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 10px;
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--accent);
-  text-decoration: none;
-}
-.cert-link:hover {
-  text-decoration: underline;
-}
 
 /* Contact info chips */
 .contact-grid {

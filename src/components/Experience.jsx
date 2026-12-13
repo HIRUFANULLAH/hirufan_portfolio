@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion'
 import { FiBriefcase } from 'react-icons/fi'
-import { FiExternalLink } from 'react-icons/fi'
 import { HiAcademicCap, HiBadgeCheck } from 'react-icons/hi'
 import Reveal from './Reveal'
 import { experience, education, certifications } from '../data'
@@ -72,9 +71,6 @@ export default function Experience() {
               <h4 className="edu-title">{c.title}</h4>
               <p className="edu-org">{c.org}</p>
               <p className="edu-blurb">{c.blurb}</p>
-              <a className="cert-link" href={c.link} target="_blank" rel="noreferrer">
-                View Certificate <FiExternalLink />
-              </a>
             </div>
           </Reveal>
         ))}

@@ -131,7 +131,6 @@ export const certifications = [
     org: 'Google Cloud · Hack2skill',
     year: '09/2026',
     blurb: 'Building, deploying and orchestrating AI agents on Google Cloud with Cloud Run.',
-    link: 'https://drive.google.com/file/d/1uY_6H5u7hioLcbnds8wHzyInIbtdTjHF/view',
   },
 ]
 
