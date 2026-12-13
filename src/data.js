@@ -124,11 +124,6 @@ export const education = [
     org: 'Tagore Govt. Arts & Science College, Pondicherry University',
     year: '2023',
   },
-  {
-    title: 'Higher Secondary School',
-    org: 'Jeevanandam Govt. Boys Higher Secondary School',
-    year: '2019',
-  },
 ]
 
 export const certifications = [

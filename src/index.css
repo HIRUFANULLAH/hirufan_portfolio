@@ -1150,8 +1150,8 @@ a {
   font-size: 13.5px;
   color: var(--muted);
 }
-.edu-card.cert {
-  grid-column: 1 / -1;
+.edu-grid > * > .edu-card {
+  height: 100%;
 }
 .edu-blurb {
   font-size: 13.5px;
