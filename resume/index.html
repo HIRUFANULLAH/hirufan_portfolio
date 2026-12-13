@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hirufanullah — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1f2d3d;
+    --navy:#2e4057;
+    --text:#333333;
+    --rule:#1f2d3d;
+    --link:#2b6cb0;
+    --page-w:210mm;
+    --page-h:297mm;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:#8f9296;
+    font-family:"Lato","Segoe UI",Calibri,Arial,sans-serif;
+    color:var(--text);
+    font-size:10pt;
+    line-height:1.30;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    width:var(--page-w);
+    height:var(--page-h);          /* exact A4 sheet: 210mm x 297mm */
+    margin:22px auto;
+    background:#fff;
+    padding:14mm;            /* equal margin on all four sides */
+    box-shadow:0 6px 22px rgba(0,0,0,.35);
+    overflow:hidden;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    text-align:center;
+    padding-bottom:2px;
+    margin-bottom:2px;
+  }
+  .name{
+    font-size:30pt;
+    font-weight:900;
+    letter-spacing:.13em;
+    color:var(--ink);
+    line-height:1.05;
+    margin:0;
+    text-transform:uppercase;
+  }
+  .role{
+    font-size:11pt;
+    font-weight:700;
+    letter-spacing:.18em;
+    color:var(--navy);
+    text-transform:uppercase;
+    margin:5px 0 7px;
+  }
+  /* Separators are real "|" characters, not CSS borders, so text
+     extraction keeps the contact fields apart for ATS parsers. */
+  .contact{
+    font-size:9.5pt;
+    color:#3a3a3a;
+    line-height:1.6;
+  }
+  .contact a{color:var(--link);text-decoration:none;}
+  .contact a:hover{text-decoration:underline;}
+  .contact .sep{color:#b9bfc6;padding:0 7px;}
+
+  /* ---------- Sections ---------- */
+  h2{
+    font-size:11pt;
+    font-weight:700;
+    letter-spacing:.05em;
+    color:var(--ink);
+    text-transform:uppercase;
+    margin:9px 0 4px;
+    padding-bottom:2px;
+    border-bottom:1.6px solid var(--rule);
+  }
+  p.summary{margin:0;}
+
+  .job-title{
+    font-weight:700;
+    color:var(--ink);
+    font-size:10pt;
+    margin-top:7px;
+  }
+  .entry-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:10px;
+    margin-top:7px;
+  }
+  .entry-head .job-title{margin-top:0;}
+  .dates{
+    font-size:9.5pt;
+    color:#3a3a3a;
+    white-space:nowrap;
+  }
+  .company{
+    font-size:9.5pt;
+    color:var(--ink);
+    margin:0 0 1px;
+  }
+  .company .sep{color:#8a8a8a;}
+
+  .page > .entry-head:first-child{margin-top:0;}
+  ul{margin:2px 0 0;padding-left:17px;}
+  li{margin-bottom:2.2px;padding-left:1px;}
+  li::marker{color:#444;}
+
+  .skills li{margin-bottom:3.2px;}
+  .skills strong{color:var(--ink);}
+
+  .placeholder{color:#9aa1a9;}
+
+  /* ---------- Print ---------- */
+  @page{size:A4;margin:0;}
+  @media print{
+    body{background:#fff;}
+    .page{
+      width:210mm;height:297mm;margin:0;
+      box-shadow:none;padding:14mm;
+      page-break-after:always;
+      overflow:hidden;
+    }
+    .page:last-child{page-break-after:auto;}
+    li,.entry-head{page-break-inside:avoid;}
+    h2{page-break-after:avoid;}
+  }
+
+  @media screen and (max-width:800px){
+    .page{width:auto;height:auto;min-height:0;overflow:visible;margin:0;padding:20px;}
+    .name{font-size:24pt;letter-spacing:.08em;}
+    .contact .sep{padding:0 4px;}
+    .entry-head{flex-direction:column;gap:0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+
+  <header>
+    <h1 class="name">Hirufanullah</h1>
+    <div class="role">Software Developer | Flutter &amp; AI Integration</div>
+    <div class="contact">
+      +971 54 564 5325 <span class="sep">|</span>
+      <a href="mailto:hirfan0307@gmail.com">hirfan0307@gmail.com</a> <span class="sep">|</span>
+      Dubai, UAE<br>
+      LinkedIn: <a href="https://linkedin.com/in/hirufanullah03">linkedin.com/in/hirufanullah03</a> <span class="sep">|</span>
+      Portfolio: <a href="https://hirufanullah.github.io/hirufan_portfolio">hirufanullah.github.io/hirufan_portfolio</a>
+    </div>
+  </header>
+
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    Software Developer with 2+ years of experience building scalable, cross-platform applications for
+    Android, iOS, Windows, and web using Flutter, Dart, React.js, React Native, and Next.js. Skilled in
+    state management (BLoC, GetX, Provider), REST and GraphQL API integration, Clean Architecture, and
+    AI application development: LLM API integration, in-app chatbots, prompt engineering, and
+    retrieval-augmented generation (RAG). Proven record delivering production applications, optimizing
+    performance, and collaborating within Agile/Scrum teams.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <ul class="skills">
+    <li><strong>Programming Languages:</strong> Dart, JavaScript, TypeScript, Python (Basic), SQL, HTML5, CSS3</li>
+    <li><strong>Frameworks &amp; State Management:</strong> Flutter, React.js, React Native, Next.js, Node.js, Firebase, Tailwind CSS, Bootstrap, BLoC, Cubit, GetX, Provider, Riverpod, Redux</li>
+    <li><strong>AI &amp; Chatbot Development:</strong> LLM API Integration (Claude / Anthropic API, OpenAI API, Google Gemini API), Chatbot Development, Conversational AI, Prompt Engineering</li>
+    <li><strong>APIs, Backend &amp; Databases:</strong> REST APIs, GraphQL, JSON Parsing, WebSockets, SignalR, OAuth 2.0, JWT Authentication, Webhooks, SQL Server, Firebase Firestore, SQLite, Hive, Redis</li>
+    <li><strong>Architecture &amp; Practices:</strong> Clean Architecture, MVVM, SOLID Principles, Responsive Design, UI/UX Design, Performance Optimization, SDLC, Unit &amp; Widget Testing, Debugging, Agile, Scrum, CI/CD, Git Flow</li>
+    <li><strong>Tools &amp; Platforms:</strong> Android Studio, VS Code, Figma, Git, GitHub, GitLab, Postman, Google Play Store, Apple App Store, Jira, MS Office</li>
+  </ul>
+
+  <h2>Professional Experience</h2>
+
+  <div class="entry-head">
+    <div class="job-title">Software Developer</div>
+    <div class="dates">09/2025 - Present</div>
+  </div>
+  <div class="company"><strong>Cave Technologies</strong> <span class="sep">|</span> Dubai, UAE</div>
+  <ul>
+    <li>Designed, built, and deployed 4+ production-level Flutter applications using GetX, BLoC, and Clean Architecture principles, including parking systems, accounting software, and procurement platforms.</li>
+    <li>Developed cross-platform mobile applications in React Native, sharing business logic and reusable component libraries across iOS and Android.</li>
+    <li>Built responsive web front-ends in React.js using functional components, hooks, and Context/Redux state management, backed by a reusable design system.</li>
+    <li>Developed and deployed Next.js admin and user panels with server-side rendering (SSR), API routes, and dynamic routing, improving page load and SEO.</li>
+    <li>Integrated REST and GraphQL APIs across Flutter, React.js, and React Native clients with JWT-based authentication, centralized error handling, and shared API service layers.</li>
+    <li>Developed responsive UI/UX components across multiple business departments and collaborated with frontend and backend teams on debugging, testing, and maintenance.</li>
+  </ul>
+
+  <div class="entry-head">
+    <div class="job-title">Flutter Developer</div>
+    <div class="dates">07/2024 - 05/2025</div>
+  </div>
+  <div class="company"><strong>SAFATECH Integrated Solution Pvt. Ltd</strong> <span class="sep">|</span> Puducherry, India</div>
+  <ul>
+    <li>Developed and maintained 5+ cross-platform Flutter applications for Android, iOS, and Windows platforms.</li>
+    <li>Integrated 15+ third-party libraries, REST APIs, and GraphQL services, accelerating feature delivery by 20%.</li>
+    <li>Improved application loading speed by 30% and UI responsiveness by 25% through optimized state management and efficient code architecture.</li>
+    <li>Designed responsive interfaces compatible with 20+ device types.</li>
+    <li>Implemented 100+ test cases, achieving 99% crash-free application performance.</li>
+    <li>Collaborated with designers and backend developers in Agile sprints to deliver scalable business applications.</li>
+  </ul>
+
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+
+  <div class="entry-head">
+    <div class="job-title">Intern - UI/UX Design &amp; Flutter Developer</div>
+    <div class="dates">03/2024 - 06/2024</div>
+  </div>
+  <div class="company"><strong>SAFATECH Integrated Solution Pvt. Ltd</strong> <span class="sep">|</span> Puducherry, India</div>
+  <ul>
+    <li>Designed responsive, cross-platform UI layouts in Flutter that adapt cleanly across mobile and Windows, maintaining consistent spacing, typography, and component behavior on varying screen sizes.</li>
+    <li>Created wireframes and mockups in Figma to plan screen flows and layouts before implementation, iterating on stakeholder feedback.</li>
+    <li>Built reusable UI components and applied role-based views so each user type sees a clean, relevant interface.</li>
+  </ul>
+
+  <h2>Projects</h2>
+
+  <div class="job-title">Ras Al Khaimah International Airport (RAKIA) Website</div>
+  <ul>
+    <li>Built the airport's live public website in React (Vite) and Tailwind CSS, with data-driven content pages, an interactive multi-level terminal map, and responsive, accessible navigation.</li>
+    <li>Integrated a live Flight Information Display (FIDS) REST API for arrivals and departures, auto-refreshing every 60 seconds with request cancellation and error handling that keeps the last good board on screen.</li>
+    <li>Built "Rakia", an AI chatbot that answers passenger questions only from the site's own content: a build-time script generates the knowledge base, keyword and synonym retrieval picks relevant entries, and Llama 3.3 (Groq API) writes grounded answers, with on-site search as a fallback.</li>
+    <li>Deployed to production on the airport's own servers, with the AI key kept server-side in a zero-dependency Node.js service and deployment set up through Docker, a Jenkins pipeline, and IIS.</li>
+  </ul>
+
+  <div class="job-title">AI Chatbot &amp; Virtual Assistant Platform</div>
+  <ul>
+    <li>Built a production conversational AI assistant in Flutter, integrated with the Claude (Anthropic) and OpenAI APIs, supporting token-by-token streaming, multi-turn context, and markdown/code rendering in chat.</li>
+    <li>Implemented function calling (tool use) so the assistant queries internal REST APIs and returns live business data (invoices, orders, and attendance records) directly inside the conversation.</li>
+    <li>Added retrieval-augmented generation (RAG) over company documents using vector embeddings and semantic search, enabling grounded answers with source citations from the internal knowledge base.</li>
+    <li>Engineered reliability around the LLM layer: exponential-backoff retries, rate-limit handling, streaming-error recovery, and token-usage tracking per user.</li>
+    <li>Secured all model credentials behind a backend proxy service instead of client-side API keys, with per-role access control over available tools.</li>
+  </ul>
+
+  <div class="job-title">Parking Management System</div>
+  <ul>
+    <li>Built a Flutter app for parking operations with real-time updates and role-based access control, deployed across mobile and Windows.</li>
+    <li>Integrated REST APIs including third-party Schweers enforcement systems, with bilingual error handling and an enforcement-availability check on payment initiation.</li>
+    <li>Optimized for ~69k-user scale using Redis/ETag caching over SignalR, and ran Artillery stress tests to identify and resolve p95/p99 latency spikes on filtered endpoints.</li>
+    <li>Hardened payment reliability by fixing webhook/redirect race conditions and wallet-deduction concurrency issues, and deployed the Next.js user panel via PM2 on Linux with a documented rollback plan.</li>
+  </ul>
+
+  <div class="job-title">Employee Management Application</div>
+  <ul>
+    <li>Built a cross-platform Flutter app unifying employee communication and HR operations, including in-app calls, one-to-one and group messaging, and scheduled group meetings.</li>
+    <li>Implemented face-recognition-based attendance and document verification with role-based access, integrated with REST APIs for real-time syncing across devices.</li>
+    <li>Integrated an AI assistant for natural-language HR queries (leave balance, policy lookup, payroll status), reducing repetitive requests to the HR team.</li>
+    <li>Delivered structured data flows and exportable reports for finance and payroll teams, and resolved critical bugs in the face-recognition flow (null-safety, double-navigation, and auto-registration logic).</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="entry-head">
+    <div class="job-title">Bachelor of Science (Computer Science)</div>
+    <div class="dates">2023</div>
+  </div>
+  <div class="company"><strong>Tagore Govt. Arts and Science College, Pondicherry University</strong> <span class="sep">|</span> Puducherry, India</div>
+
+</div>
+
+</body>
+</html>

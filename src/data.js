@@ -124,6 +124,14 @@ export const education = [
 
 export const projects = [
   {
+    heading: 'RAK International Airport',
+    subtitle: 'Official Airport Website',
+    image: asset('/assets/projects/rak-airport.jpg'),
+    tags: ['Website', 'AI Chatbot'],
+    blurb:
+      'Live airport website running on RAKIA’s own servers — real-time arrivals & departures, an interactive terminal map and “Rakia”, an AI chatbot for passengers.',
+  },
+  {
     heading: 'Parking Management',
     subtitle: 'Real-time Parking System',
     image: asset('/assets/projects/parking.jpg'),
@@ -138,14 +146,6 @@ export const projects = [
     tags: ['Mobile App', 'Windows App'],
     blurb:
       'A cross-platform accounting app with transaction management, structured data flows, financial reporting and exportable reports for finance teams.',
-  },
-  {
-    heading: 'Procurement Platform',
-    subtitle: 'Vendor & Purchase Management',
-    image: asset('/assets/projects/procurement.jpg'),
-    tags: ['Mobile App'],
-    blurb:
-      'Vendor and purchase-management modules with multi-stage approval workflows and integrated document management for purchase orders and vendor records.',
   },
   {
     heading: 'Employee Management',
