@@ -29,7 +29,7 @@ export const stats = [
 export const about = {
   paragraphs: [
     'I’m a passionate, detail-oriented developer who turns ideas into seamless, production-ready apps. From single-codebase Flutter products to responsive web, I care about clean architecture, smooth motion and experiences that simply feel right.',
-    'I’ve delivered 9+ production applications across two companies — the Ras Al Khaimah International Airport website, parking and accounting systems, POS and more — integrating REST/GraphQL APIs, AI chatbots and automation workflows while collaborating closely with design and backend teams.',
+    'I’ve delivered 9+ production applications across two companies — parking and accounting systems, employee management, POS and more — integrating REST/GraphQL APIs, AI chatbots and automation workflows while collaborating closely with design and backend teams.',
   ],
   facts: [
     { label: 'Location', value: 'Dubai, UAE' },
@@ -89,7 +89,6 @@ export const experience = [
     points: [
       'Designed scalable Flutter apps with GetX, BLoC & Clean Architecture.',
       'Built & deployed 4+ production apps — parking, accounting & employee management.',
-      'Shipped the Ras Al Khaimah International Airport website, live on the airport’s servers.',
       'Integrated LLM chatbots and AI-powered features across Flutter, React and Next.js apps.',
       'Built responsive UI/UX components across multiple business departments.',
     ],
