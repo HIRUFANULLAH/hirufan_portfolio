@@ -1150,6 +1150,27 @@ a {
   font-size: 13.5px;
   color: var(--muted);
 }
+.edu-card.cert {
+  grid-column: 1 / -1;
+}
+.edu-blurb {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+.cert-link:hover {
+  text-decoration: underline;
+}
 
 /* Contact info chips */
 .contact-grid {
@@ -1246,9 +1267,9 @@ a {
 /* ===== Services ===== */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
-  max-width: 1040px;
+  max-width: 880px;
   margin: 0 auto;
 }
 .service-card {

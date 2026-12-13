@@ -1,6 +1,6 @@
 import Tilt from 'react-parallax-tilt'
 import { FaMobileScreenButton, FaWindows } from 'react-icons/fa6'
-import { TbWorldWww } from 'react-icons/tb'
+import { TbWorldWww, TbSparkles } from 'react-icons/tb'
 import Reveal from './Reveal'
 import { services } from '../data'
 
@@ -8,6 +8,7 @@ const icons = {
   mobile: <FaMobileScreenButton />,
   windows: <FaWindows />,
   web: <TbWorldWww />,
+  ai: <TbSparkles />,
 }
 
 export default function Services() {

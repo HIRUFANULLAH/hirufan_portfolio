@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion'
 import { FiBriefcase } from 'react-icons/fi'
-import { HiAcademicCap } from 'react-icons/hi'
+import { FiExternalLink } from 'react-icons/fi'
+import { HiAcademicCap, HiBadgeCheck } from 'react-icons/hi'
 import Reveal from './Reveal'
-import { experience, education } from '../data'
+import { experience, education, certifications } from '../data'
 
 export default function Experience() {
   return (
@@ -58,6 +59,22 @@ export default function Experience() {
                 <h4 className="edu-title">{e.title}</h4>
                 <p className="edu-org">{e.org}</p>
               </div>
+            </div>
+          </Reveal>
+        ))}
+        {certifications.map((c, i) => (
+          <Reveal key={c.title} delay={0.06 * (education.length + i)} className="edu-card cert">
+            <span className="edu-icon">
+              <HiBadgeCheck />
+            </span>
+            <div>
+              <div className="edu-year">Certification · {c.year}</div>
+              <h4 className="edu-title">{c.title}</h4>
+              <p className="edu-org">{c.org}</p>
+              <p className="edu-blurb">{c.blurb}</p>
+              <a className="cert-link" href={c.link} target="_blank" rel="noreferrer">
+                View Certificate <FiExternalLink />
+              </a>
             </div>
           </Reveal>
         ))}

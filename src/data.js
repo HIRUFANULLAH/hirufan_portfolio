@@ -9,12 +9,13 @@ export const profile = {
   roles: [
     'Software Developer',
     'Flutter Developer',
+    'AI Integration Developer',
     'Mobile App Developer',
     'UI / UX Designer',
   ],
   location: 'Dubai, UAE',
   summary:
-    'Flutter & software developer with 2+ years of experience building scalable, cross-platform applications for Android, iOS, Windows and web. Skilled in Dart, Flutter, React.js, REST & GraphQL APIs and Clean Architecture — with a sharp eye for responsive UI/UX and performance.',
+    'Software developer with 2+ years of experience building scalable, cross-platform applications for Android, iOS, Windows and web with Flutter, React.js and Next.js — and integrating AI into them, from LLM-powered chatbots to RAG. Google Cloud Gen AI Academy certified.',
   image: asset('/assets/img/profile.png'),
 }
 
@@ -28,7 +29,7 @@ export const stats = [
 export const about = {
   paragraphs: [
     'I’m a passionate, detail-oriented developer who turns ideas into seamless, production-ready apps. From single-codebase Flutter products to responsive web, I care about clean architecture, smooth motion and experiences that simply feel right.',
-    'I’ve delivered 9+ production applications across two companies — parking systems, accounting & procurement platforms, POS and more — integrating REST/GraphQL APIs, AI-powered features and automation workflows while collaborating closely with design and backend teams.',
+    'I’ve delivered 9+ production applications across two companies — the Ras Al Khaimah International Airport website, parking and accounting systems, POS and more — integrating REST/GraphQL APIs, AI chatbots and automation workflows while collaborating closely with design and backend teams.',
   ],
   facts: [
     { label: 'Location', value: 'Dubai, UAE' },
@@ -61,15 +62,22 @@ export const services = [
   {
     icon: 'web',
     title: 'Website',
-    desc: 'Responsive, modern websites and web apps crafted with Flutter Web and React.js.',
+    desc: 'Responsive, modern websites and web apps crafted with React.js, Next.js and Flutter Web.',
+  },
+  {
+    icon: 'ai',
+    title: 'AI Integration',
+    desc: 'LLM-powered chatbots and assistants built into your app — Claude, OpenAI and Gemini APIs, RAG over your own data.',
   },
 ]
 
 // Full tech list for the scrolling marquee.
 export const techStack = [
-  'Dart', 'Flutter', 'JavaScript', 'React.js', 'Python', 'HTML5', 'CSS3',
-  'Firebase', 'REST API', 'GraphQL', 'GetX', 'BLoC', 'Provider', 'Clean Architecture',
-  'MVVM', 'Tailwind CSS', 'Bootstrap', 'Node.js', 'Figma', 'Git', 'GitHub', 'GitLab',
+  'Dart', 'Flutter', 'JavaScript', 'TypeScript', 'React.js', 'React Native', 'Next.js',
+  'Python', 'HTML5', 'CSS3', 'Firebase', 'REST API', 'GraphQL', 'SignalR', 'Redis',
+  'GetX', 'BLoC', 'Provider', 'Clean Architecture', 'MVVM', 'Tailwind CSS', 'Node.js',
+  'Claude API', 'OpenAI API', 'Gemini API', 'RAG', 'Google Cloud Run',
+  'Figma', 'Git', 'GitHub', 'GitLab',
 ]
 
 export const experience = [
@@ -80,8 +88,9 @@ export const experience = [
     period: '09/2025 — Present',
     points: [
       'Designed scalable Flutter apps with GetX, BLoC & Clean Architecture.',
-      'Built & deployed 4+ production apps — parking, accounting & procurement platforms.',
-      'Integrated AI-powered features and automation workflows that boosted productivity.',
+      'Built & deployed 4+ production apps — parking, accounting & employee management.',
+      'Shipped the Ras Al Khaimah International Airport website, live on the airport’s servers.',
+      'Integrated LLM chatbots and AI-powered features across Flutter, React and Next.js apps.',
       'Built responsive UI/UX components across multiple business departments.',
     ],
   },
@@ -89,7 +98,7 @@ export const experience = [
     role: 'Flutter Developer',
     company: 'SAFATECH Integrated Solution',
     place: 'Puducherry, India',
-    period: '03/2024 — 05/2025',
+    period: '07/2024 — 05/2025',
     points: [
       'Developed & maintained 5+ cross-platform apps for Android, iOS & Windows.',
       'Integrated 15+ libraries, REST & GraphQL services — +20% feature delivery.',
@@ -119,6 +128,16 @@ export const education = [
     title: 'Higher Secondary School',
     org: 'Jeevanandam Govt. Boys Higher Secondary School',
     year: '2019',
+  },
+]
+
+export const certifications = [
+  {
+    title: 'Google Cloud Gen AI Academy — APAC 2026, Cohort 3',
+    org: 'Google Cloud · Hack2skill',
+    year: '09/2026',
+    blurb: 'Building, deploying and orchestrating AI agents on Google Cloud with Cloud Run.',
+    link: 'https://drive.google.com/file/d/1uY_6H5u7hioLcbnds8wHzyInIbtdTjHF/view',
   },
 ]
 
@@ -153,7 +172,7 @@ export const projects = [
     image: asset('/assets/projects/employee.jpg'),
     tags: ['Mobile App', 'Windows App'],
     blurb:
-      'An all-in-one workforce platform — instant messaging, group meetings, document verification and employee attendance reporting, with role-based access.',
+      'An all-in-one workforce platform — messaging, group meetings, face-recognition attendance, document verification and an AI assistant for HR questions.',
   },
   {
     heading: 'Restaurant POS',
@@ -181,7 +200,7 @@ export const projects = [
   },
 ]
 
-export const navItems = ['Home', 'About', 'Skills', 'Services', 'Projects', 'Contact']
+export const navItems = ['Home', 'About', 'Skills', 'Services', 'Projects', 'Experience', 'Contact']
 
 export const sectionId = {
   Home: 'home',
@@ -189,6 +208,7 @@ export const sectionId = {
   Skills: 'skills',
   Services: 'services',
   Projects: 'projects',
+  Experience: 'experience',
   Contact: 'contact',
 }
 

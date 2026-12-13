@@ -8,6 +8,7 @@ import About from './components/About'
 import Skills from './components/Skills'
 import Services from './components/Services'
 import Projects from './components/Projects'
+import Experience from './components/Experience'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import useScrollSpy from './hooks/useScrollSpy'
@@ -35,6 +36,7 @@ export default function App() {
         <Skills />
         <Services />
         <Projects />
+        <Experience />
         <Contact />
       </main>
 
